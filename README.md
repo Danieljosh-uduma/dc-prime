@@ -47,6 +47,16 @@ Make sure you have the following installed:
     ```
 5. Open the `index.html` file in your browser to view the application.
 
+## Updating church details and sermons
+
+Service time, address, contact details, giving account and the sermon list all live at the top of [`assets/js/app.js`](assets/js/app.js) in the `CHURCH` and `SERMONS` objects. Edit them there and every page updates. Fields marked `TODO` are still placeholders.
+
+- Add a sermon video by putting its YouTube video ID in `youtube`. It then plays in a pop-up player.
+- Add an MP3 link in `audio` to show a "Download audio" button, for people who want to save data.
+- Discipleship sign-ups are sent to `whatsapp` if it's set, otherwise to `email`.
+
+After changing any HTML or CSS, rebuild the stylesheet: `npx tailwindcss@3 -i ./assets/css/input.css -o ./assets/css/output.css --minify`
+
 ## Usage
 
 - Navigate through the website to watch sermons.

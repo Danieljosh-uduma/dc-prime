@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sermons | DC Prime Isolo</title>
+    <meta name="description" content="Watch or download sermons from DC Prime Isolo.">
+    <meta name="theme-color" content="#073E9C">
+    <link rel="icon" href="../assets/images/logo/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400..800;1,400..800&family=Unbounded:wght@500..800&display=swap">
+    <link rel="stylesheet" href="../assets/css/output.css">
+</head>
+<body data-root="../">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap site-header__bar">
+            <a class="brand" href="../index.html">
+                <img src="../assets/images/logo/logo.png" alt="" width="42" height="42">
+                DC Prime Isolo
+            </a>
+            <nav class="nav" aria-label="Main">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../pages/about.html">Who we are</a></li>
+                    <li><a href="../pages/sermons.html" aria-current="page">Sermons</a></li>
+                    <li><a href="../pages/discipleship.html">Discipleship class</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a class="btn btn-sun" href="../pages/give.html">Give</a>
+                <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav">
+                    <span class="visually-hidden">Menu</span>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+                </button>
+            </div>
+        </div>
+        <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                    <li><a href="../pages/about.html">Who we are</a></li>
+                    <li><a href="../pages/sermons.html" aria-current="page">Sermons</a></li>
+                    <li><a href="../pages/discipleship.html">Discipleship class</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <section class="page-hero" aria-labelledby="page-title">
+            <div class="wrap">
+                <div class="prism" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+                <h1 id="page-title" class="display page-hero__title">Sermons</h1>
+                <p class="lede">Missed a Sunday or want to hear it again? Watch online, or download the audio to save data.</p>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="newest-title">
+            <div class="wrap">
+                <h2 id="newest-title" class="visually-hidden">Newest sermon</h2>
+                <div data-latest-archive></div>
+            </div>
+        </section>
+
+        <section class="section section--wall" aria-labelledby="all-title">
+            <div class="wrap">
+                <div class="section__head">
+                    <div>
+                        <h2 id="all-title" class="display h-section">All sermons</h2>
+                        <p data-count role="status" aria-live="polite"></p>
+                    </div>
+                    <label class="visually-hidden" for="sermon-search">Search sermons</label>
+                    <input id="sermon-search" class="search" type="search" placeholder="Search by title or topic" data-search>
+                </div>
+                <div class="filters" data-filters role="group" aria-label="Filter by series" style="margin-bottom:2rem"></div>
+                <ul class="rows" data-archive></ul>
+                <noscript><p class="empty">Turn on JavaScript to see the sermon list.</p></noscript>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="site-footer__grid">
+                <div>
+                    <img src="../assets/images/logo/logo.png" alt="DC Prime Isolo" width="56" height="56">
+                    <p class="display site-footer__tag">Raising leaders that transform society.</p>
+                </div>
+                <div>
+                    <h2>Visit</h2>
+                    <ul>
+                        <li><a href="../pages/about.html">Who we are</a></li>
+                        <li><a href="../pages/sermons.html">Sermons</a></li>
+                        <li><a href="../pages/discipleship.html">Discipleship class</a></li>
+                        <li><a href="../pages/give.html">Give</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Follow</h2>
+                    <ul>
+                        <li><a data-social="youtube" href="#" rel="noopener">YouTube</a></li>
+                        <li><a data-social="instagram" href="#" rel="noopener">Instagram</a></li>
+                        <li><a href="../index.html#nearby">Find a Dominion City near you</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="site-footer__base">DC Prime Isolo is the teens' church of Dominion City, Isolo. &copy; <span data-year>2026</span></p>
+        </div>
+    </footer>
+    <dialog id="player" class="player" aria-label="Sermon video">
+        <button type="button" class="btn btn-ghost player__close">Close video</button>
+        <iframe class="player__frame" src="about:blank" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+    </dialog>
+    <script src="../assets/js/app.js"></script>
+</body>
+</html>

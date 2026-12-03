@@ -3,63 +3,173 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://kit.fontawesome.com/d229b41f14.js" crossorigin="anonymous"></script>
+    <title>DC Prime Isolo: the teens' church of Dominion City Isolo</title>
+    <meta name="description" content="Raising godly youths for Christ. Sunday services, sermons and discipleship for teenagers in Isolo, Lagos.">
+    <meta name="theme-color" content="#073E9C">
+    <link rel="icon" href="assets/images/logo/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400..800;1,400..800&family=Unbounded:wght@500..800&display=swap">
     <link rel="stylesheet" href="assets/css/output.css">
-    <title>Document</title>
 </head>
-<body>
-    <header class="flex relative bg-[var(--primary-color)] w-full h-16 text-white text-sm md:text-base font-bold justify-between items-center px-5 md:px-40 uppercase">
-        <logo class="flex flex-col h-14 items-center justify-center">
-            <img class="w-16 md:h-16 -mt-2 md:-mt-4 md:mb-1 items-center" src="/assets/images/logo/logo.png" alt="dominion-city logo">
-            <h3 class="-mt-4 hidden md:block">dc prime isolo</h3>
-        </logo>
-        <nav>
-            <ul class="nav-links navlinks md:flex hidden">
-                <li><a href="">home</a></li>
-                <li><a href="">who we are</a></li>
-                <li><a href="">sermon</a></li>
-                <li><a href="">discipleship class</a></li>
-            </ul>
-
-            <nav>
-                <ul class="absolute top-16 left-0 bg-gray-600 text-white w-full h-auto transition-all duration-300 ease-in-out z-30 text-center [&>li]:mb-2 hidden">
-                    <li><a href="">home</a></li>
-                    <li><a href="">who we are</a></li>
-                    <li><a href="">sermon</a></li>
-                    <li><a href="">discipleship class</a></li>
+<body data-root="">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap site-header__bar">
+            <a class="brand" href="index.html">
+                <img src="assets/images/logo/logo.png" alt="" width="42" height="42">
+                DC Prime Isolo
+            </a>
+            <nav class="nav" aria-label="Main">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="pages/about.html">Who we are</a></li>
+                    <li><a href="pages/sermons.html">Sermons</a></li>
+                    <li><a href="pages/discipleship.html">Discipleship class</a></li>
                 </ul>
             </nav>
-        </nav>
-        <div class="flex items-center gap-4">
-            <button class="bg-[var(--white)] text-[var(--primary-color)] px-2 py-1 md:px-6 md:py-3 rounded-lg uppercase">your giving</button>
-            <div class="cursor-pointer md:hidden">
-                <i class="fa-solid fa-bars fa-lg" style="color: #fcfcfd;"></i>
+            <div class="header-actions">
+                <a class="btn btn-sun" href="pages/give.html">Give</a>
+                <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav">
+                    <span class="visually-hidden">Menu</span>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+                </button>
             </div>
         </div>
-        
+        <nav id="mobile-nav" class="mobile-nav" aria-label="Main" hidden>
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="pages/about.html">Who we are</a></li>
+                    <li><a href="pages/sermons.html">Sermons</a></li>
+                    <li><a href="pages/discipleship.html">Discipleship class</a></li>
+            </ul>
+        </nav>
     </header>
-    <hero class="flex w-full h-[105vh] bg-gradient-to-b relative from-gray-600 to-gray-700">
-        
-        <div class="w-[23%] h-full absolute md:relative text-white flex justify-end">
-            <div class="w-[75%] pt-32 md:pt-36">
-                <p class="text-xs md:text-base font-bold mb-4 relative w-[300%] z-20">What we envision</p>
-                <h2 class="relative w-[500%] md:w-[160%] z-20 text-4xl md:text-6xl font-bold leading-10 md:leading-[5rem] mb-12 md:mb-16">Raising Godly Youths For Christ </h2>
-                <p class="text-xs md:text-base font-bold leading-5 md:leading-6 w-[350%] md:w-[120%] relative z-20 mb-16">we envision raising Godly youths for Christ, disciplined to go into all sphere of the world with the power of GOD.</p>
 
-                <div class="relative w-[400%] md:w-[150%] flex z-20 btn font-bold items-center text-center text-sm md:text-lg uppercase text-white">
-                    <a href="" class="bg-[var(--primary-color)] px-4 py-2 rounded-lg mr-5 md:mr-10">who we are</a>
-                    <a href="" class="bg-[rgba(0,0,0,0.2)] px-4 py-2 rounded-lg border-2 border-[var(--white)]">latest sermon</a>
+    <main id="main">
+
+        <section class="hero" aria-labelledby="hero-title">
+            <img class="hero__img" src="assets/images/index/hero.jpg" alt="Four DC Prime teens against a blue wall, smiling with their hands raised" width="1440" height="960" fetchpriority="high">
+            <div class="wrap hero__inner">
+                <div class="prism" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+                <h1 id="hero-title" class="display hero__title">Raising godly youths for Christ.</h1>
+                <p class="hero__copy">We're the teens' church of Dominion City Isolo. Every Sunday we worship together, open the Bible together, and learn to carry God's power into school, home and everywhere else.</p>
+                <div class="hero__actions">
+                    <a class="btn btn-sun" href="#first-sunday">Plan your first Sunday</a>
+                    <a class="btn btn-ghost" href="#latest">Watch the latest sermon</a>
                 </div>
             </div>
-        
+        </section>
 
+        <section class="sunday" data-sunday aria-label="Next service">
+            <div class="wrap sunday__inner">
+                <div>
+                    <p class="display sunday__when" data-sunday-when>Every Sunday</p>
+                    <p class="sunday__meta"><span class="sunday__count" data-sunday-count></span></p>
+                    <p class="sunday__place" data-sunday-place>Isolo, Lagos</p>
+                </div>
+                <a class="btn btn-ink" data-directions href="https://www.google.com/maps/search/?api=1&query=Dominion%20City%20Isolo%2C%20Lagos" target="_blank" rel="noopener">Get directions</a>
+            </div>
+        </section>
+
+        <section class="section" id="latest" aria-labelledby="latest-title">
+            <div class="wrap">
+                <div class="section__head">
+                    <h2 id="latest-title" class="display h-section">Latest sermon</h2>
+                    <a class="link" href="pages/sermons.html">All sermons</a>
+                </div>
+                <div data-latest></div>
+                <ul class="rows" data-recent style="margin-top:4rem" aria-label="Recent sermons"></ul>
+                <noscript><p class="empty">Turn on JavaScript to see the sermon list.</p></noscript>
+            </div>
+        </section>
+
+        <section class="section section--wall" id="first-sunday" aria-labelledby="first-title">
+            <div class="wrap">
+                <div class="section__head">
+                    <div>
+                        <h2 id="first-title" class="display h-section">Your first Sunday</h2>
+                        <p class="lede">Come as you are and bring a friend. Here's what happens when you walk in.</p>
+                    </div>
+                </div>
+                <ol class="steps">
+                    <li class="step">
+                        <h3>Find the welcome desk</h3>
+                        <p>Someone your age will say hi, take your name and find you a seat. No one gets put on the spot.</p>
+                    </li>
+                    <li class="step">
+                        <h3>Worship</h3>
+                        <p>Loud, joyful and led by teens. Sing, raise your hands or just listen. All of it is welcome.</p>
+                    </li>
+                    <li class="step">
+                        <h3>The word</h3>
+                        <p>A Bible message about real life: school, friends, money, purpose. Bring a Bible or use the one on your phone.</p>
+                    </li>
+                    <li class="step">
+                        <h3>Stay and hang out</h3>
+                        <p>After service, meet people, ask questions and find out about the discipleship class.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="section section--blue" aria-labelledby="disc-title">
+            <div class="wrap split">
+                <div>
+                    <h2 id="disc-title" class="display h-section">New to faith, or ready to go deeper?</h2>
+                    <p class="lede">The discipleship class walks you through the basics of following Jesus with a small group and a teacher who knows your name.</p>
+                    <a class="btn btn-sun" href="pages/discipleship.html">See the discipleship class</a>
+                </div>
+                <img class="split__img" src="assets/images/about/church%201.jpeg" alt="Teens with eyes closed and hands raised in worship" loading="lazy" width="1146" height="789">
+            </div>
+        </section>
+
+        <section class="section" id="nearby" aria-labelledby="nearby-title">
+            <div class="wrap split split--flip">
+                <div>
+                    <h2 id="nearby-title" class="display h-section">Not near Isolo?</h2>
+                    <p class="lede">Dominion City has churches across Lagos and beyond. Share your location and we'll show you the ones closest to you.</p>
+                    <button class="btn btn-blue" type="button" data-nearby>Find a church near me</button>
+                    <p class="status" data-nearby-status role="status" aria-live="polite"></p>
+                </div>
+                <iframe class="map" data-map title="Map of Dominion City churches" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="site-footer__grid">
+                <div>
+                    <img src="assets/images/logo/logo.png" alt="DC Prime Isolo" width="56" height="56">
+                    <p class="display site-footer__tag">Raising leaders that transform society.</p>
+                </div>
+                <div>
+                    <h2>Visit</h2>
+                    <ul>
+                        <li><a href="pages/about.html">Who we are</a></li>
+                        <li><a href="pages/sermons.html">Sermons</a></li>
+                        <li><a href="pages/discipleship.html">Discipleship class</a></li>
+                        <li><a href="pages/give.html">Give</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Follow</h2>
+                    <ul>
+                        <li><a data-social="youtube" href="#" rel="noopener">YouTube</a></li>
+                        <li><a data-social="instagram" href="#" rel="noopener">Instagram</a></li>
+                        <li><a href="index.html#nearby">Find a Dominion City near you</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="site-footer__base">DC Prime Isolo is the teens' church of Dominion City, Isolo. &copy; <span data-year>2026</span></p>
         </div>
-        <div class="grid grid-cols-1 grid-rows-1 w-[100%] md:w-[78%] h-full">
-            <div class="col-start-1 row-start-1 bg-[rgba(0,0,0,0.6)] md:bg-[rgba(0,0,0,0.2)] z-10"></div>
-            <img src="/assets/images/index/hero.png" alt="financial breaktthrough flier" loading="lazy" class="col-start-1 row-start-1 w-full h-full object-cover object-center z-0">
-            <!-- <div class="bg-[rgba(0,0,0,0.2)] h-full w-full">overlay</div> -->
-        </div>
-    </hero>
-    
+    </footer>
+    <dialog id="player" class="player" aria-label="Sermon video">
+        <button type="button" class="btn btn-ghost player__close">Close video</button>
+        <iframe class="player__frame" src="about:blank" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+    </dialog>
+    <script src="assets/js/app.js"></script>
 </body>
 </html>

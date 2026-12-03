@@ -1,9 +1,8 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ['./pages/about.html', './pages/sermons.html', './index.html'],
+  content: ['./index.html', './pages/**/*.html', './assets/js/**/*.js'],
   theme: {
     extend: {},
   },
   plugins: [],
 }
-
